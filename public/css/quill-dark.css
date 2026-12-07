@@ -1,0 +1,41 @@
+/* ===== BASE ===== */
+
+.ql-editor {
+    background: #121212;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+/* ===== DISABLE HEADERS ===== */
+.ql-toolbar .ql-header,
+.ql-toolbar button[value="1"],
+.ql-toolbar button[value="2"] {
+    display: none !important;
+}
+
+/* ===== SIZE IN PX ===== */
+.ql-size-12px { font-size: 12px; }
+.ql-size-14px { font-size: 14px; }
+.ql-size-16px { font-size: 16px; }
+.ql-size-18px { font-size: 18px; }
+.ql-size-20px { font-size: 20px; }
+.ql-size-24px { font-size: 24px; }
+.ql-size-28px { font-size: 28px; }
+.ql-size-32px { font-size: 32px; }
+.ql-size-36px { font-size: 36px; }
+
+/* ===== DARK TOOLBAR ===== */
+.ql-toolbar {
+    background: #1b1b1b;
+    border-color: #2a2a2a;
+}
+
+.ql-toolbar button,
+.ql-toolbar .ql-picker-label {
+    color: #e5e5e5;
+}
+
+.ql-toolbar button:hover,
+.ql-toolbar button.ql-active {
+    color: #ffffff;
+}
